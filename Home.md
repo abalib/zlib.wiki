@@ -27,4 +27,17 @@ Usage example:
 
     ./makedht jabber1.lzcount jabber1.dht
 
+    ./makedht jabber1.lzcount jabber1.dht
+    bytes: 19  invalid bits: 4
+    00000000000000000000000000000094
+    203826000000220058c5a6900244f0c3
+    d7770700000000000000000000000000
+    
+
+    Hex dump of the same:
+   
+    xxd jabber1.dht
+    0000000: 2038 2600 0000 2200 58c5 a690 0244 f0c3   8&...".X....D..
+    0000010: d777 07                                  .w.
+
 More details on usage are found in the makedht.c comments.

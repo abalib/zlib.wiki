@@ -6,7 +6,7 @@ We introduced a new zlib function, deflate_make_dht(). Also provided sample code
 Why and who needs this function?
 ---
 + If you are studying Zlib.
-+ If you are debugging your own inflate function, implemented in software or hardware, and want to test it with various huffman tables.
++ If you are debugging your own inflate implementation, implemented in software or hardware, and you want to test it with various huffman tables that zlib would have produced.
 
 How to use it?
 ---

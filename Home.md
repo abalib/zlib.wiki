@@ -22,4 +22,4 @@ Usage example:
 
     ./makedht jabber1.lzcount jabber1.dht
 
-More details on usage is found in the makedht.c comments.
+More details on usage are found in the makedht.c comments.

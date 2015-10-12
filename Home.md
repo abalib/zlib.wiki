@@ -19,6 +19,7 @@ Clone the make-dht branch. Follow the zlib README instructions.
     cc -O -I.. -o makedht  makedht.c ../libz.a
 
 Usage example:
+
     ./makedht jabber1.lzcount jabber1.dht
 
 More details on usage is found in the makedht.c comments.

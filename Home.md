@@ -27,7 +27,6 @@ Usage example:
 
     ./makedht jabber1.lzcount jabber1.dht
 
-    ./makedht jabber1.lzcount jabber1.dht
     bytes: 19  invalid bits: 4
     00000000000000000000000000000094
     203826000000220058c5a6900244f0c3

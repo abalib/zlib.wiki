@@ -10,7 +10,7 @@ Why and who needs this function?
 
 How to use it?
 ---
-Clone abali/zlib and checkout make-dht or develop:
+Clone abalib/zlib and checkout make-dht or develop:
 
     git clone https://github.com/abalib/zlib
     git checkout make-dht

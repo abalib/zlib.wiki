@@ -10,7 +10,12 @@ Why and who needs this function?
 
 How to use it?
 ---
-Clone the make-dht branch. Follow the zlib README instructions.
+Clone the make-dht branch of zlib:
+
+    git clone https://github.com/abalib/zlib
+    git checkout make-dht
+
+Follow the zlib README instructions.
 
     cd to zlib root directory
     ./configure

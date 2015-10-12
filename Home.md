@@ -39,4 +39,19 @@ Usage example:
     0000000: 2038 2600 0000 2200 58c5 a690 0244 f0c3   8&...".X....D..
     0000010: d777 07                                  .w.
 
+Contents of jabber1.lzcount. Symbol 32 occurs 2 times, 39 occurs 1 times, ... ,
+distance symbols 0 and 29 occur 0 times.  Missing symbols occur 0 times by default:
+
+    32  :          2
+    39  :          1
+    84  :          1
+    97  :          1
+    98  :          1
+    114 :          1
+    115 :          1
+    119 :          1
+    256 :          1
+    0   :          0
+    29  :          0
+
 More details on usage are found in the makedht.c comments.

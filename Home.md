@@ -10,6 +10,15 @@ Why and who needs this function?
 
 How to use it?
 ---
+Clone the make-dht branch. Follow the zlib README instructions.
 
+   cd to zlib root directory
+   ./configure
+   make
+   cd examples
+   cc -O -I.. -o makedht  makedht.c ../libz.a
 
+Usage example:
+   ./makedht jabber1.lzcount jabber1.dht
 
+More details on usage is found in the makedht.c comments.

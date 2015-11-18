@@ -7,6 +7,7 @@ Why and who needs this function?
 ---
 + If you are studying Zlib.
 + If you are debugging your own inflate implementation, implemented in software or hardware, and you want to test it with various huffman tables that zlib would have produced.
++ If your hardware cannot produce its own huffman table but needs zlib to help.
 
 How to use it?
 ---
